@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xamdamov-abu-bakr.github.io/sitemap.xml
