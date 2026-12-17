@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UR5e gesture control, with demo video | Xamdamov Abu Bakr</title>
+<meta name="description" content="Xamdamov Abu Bakr's UR5e gesture control: a camera reads a fist or one to five fingers and the arm moves to a taught pose after a 3-second hold. Demo video.">
+<link rel="canonical" href="https://xamdamov-abu-bakr.github.io/gesture-control/">
+<meta name="author" content="Xamdamov Abu Bakr">
+<meta name="theme-color" content="#F3F4F1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Xamdamov Abu Bakr">
+<meta property="og:title" content="UR5e gesture control, with demo video | Xamdamov Abu Bakr">
+<meta property="og:description" content="Xamdamov Abu Bakr's UR5e gesture control: a camera reads a fist or one to five fingers and the arm moves to a taught pose after a 3-second hold. Demo video.">
+<meta property="og:url" content="https://xamdamov-abu-bakr.github.io/gesture-control/">
+<meta property="og:image" content="https://xamdamov-abu-bakr.github.io/img/gesture-control/og-ur5e-gesture-control-xamdamov-abu-bakr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Universal Robots UR5e arm in a lab, raised, with an operator's hand at the right edge of the frame">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@XamdamovAbuBakr">
+<meta name="twitter:title" content="UR5e gesture control, with demo video | Xamdamov Abu Bakr">
+<meta name="twitter:description" content="Xamdamov Abu Bakr's UR5e gesture control: a camera reads a fist or one to five fingers and the arm moves to a taught pose after a 3-second hold. Demo video.">
+<meta name="twitter:image" content="https://xamdamov-abu-bakr.github.io/img/gesture-control/og-ur5e-gesture-control-xamdamov-abu-bakr.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/source-serif-4-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://xamdamov-abu-bakr.github.io/gesture-control/",
+      "url": "https://xamdamov-abu-bakr.github.io/gesture-control/",
+      "name": "UR5e gesture control, with demo video | Xamdamov Abu Bakr",
+      "description": "Xamdamov Abu Bakr's UR5e gesture control: a camera reads a fist or one to five fingers and the arm moves to a taught pose after a 3-second hold. Demo video.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "about": {
+        "@id": "https://xamdamov-abu-bakr.github.io/gesture-control/#project"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Xamdamov Abu Bakr",
+            "item": "https://xamdamov-abu-bakr.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Projects",
+            "item": "https://xamdamov-abu-bakr.github.io/#projects"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "UR5e gesture control",
+            "item": "https://xamdamov-abu-bakr.github.io/gesture-control/"
+          }
+        ]
+      },
+      "dateModified": "2026-12-16"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://xamdamov-abu-bakr.github.io/gesture-control/#project",
+      "name": "UR5e Gesture Control",
+      "codeRepository": "https://github.com/Xamdamov-Abu-Bakr/ur5e-gesture-control",
+      "programmingLanguage": "Python",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "dateCreated": "2026-11-03",
+      "description": "Vision-guided gesture control of a physical Universal Robots UR5e: YuNet face detection, MediaPipe Hands, URScript motion and read-only RTDE feedback."
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://xamdamov-abu-bakr.github.io/video/ur5e-gesture-control-xamdamov-abu-bakr.mp4",
+      "name": "UR5e gesture control demo by Xamdamov Abu Bakr",
+      "description": "A physical UR5e moves to taught poses chosen by hand gestures in front of a network camera.",
+      "thumbnailUrl": "https://xamdamov-abu-bakr.github.io/img/gesture-control/ur5e-gesture-control-demo-xamdamov-abu-bakr.jpg",
+      "contentUrl": "https://xamdamov-abu-bakr.github.io/video/ur5e-gesture-control-xamdamov-abu-bakr.mp4",
+      "uploadDate": "2026-11-03T12:56:53+05:00",
+      "duration": "PT20S",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "embedUrl": "https://xamdamov-abu-bakr.github.io/gesture-control/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <a class="bar-name" href="../">Xamdamov Abu Bakr</a>
+    <nav aria-label="Site">
+      <a href="../#projects">Projects</a>
+      <a href="../#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+
+<header class="wrap pp-head">
+  <p class="crumb"><a href="../#projects">All projects</a></p>
+  <div class="pp-intro">
+    <p class="kicker"><span class="status" data-s="ok">Tested on a physical UR5e</span><span><time datetime="2026-11">November 2026</time></span></p>
+    <h1 class="pp-title">UR5e gesture control</h1>
+    <p class="pp-lede">A network camera watches the operator, and the right hand chooses where a Universal Robots UR5e goes: a fist or one to five fingers, each tied to a pose I taught. The arm moves only after the same gesture has held for 3 seconds.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>Robot</dt><dd>Universal Robots UR5e</dd></div>
+    <div><dt>Camera</dt><dd>RTSP network camera, Hikvision-compatible</dd></div>
+    <div><dt>Vision</dt><dd>YuNet face detection, MediaPipe Hands, OpenCV</dd></div>
+    <div><dt>Robot link</dt><dd>URScript over TCP 30002, read-only RTDE over 30004</dd></div>
+    <div><dt>Hold rule</dt><dd>3 s steady, in a 3.3 s window, with 85% agreement</dd></div>
+  </dl>
+</header>
+
+<figure class="wrap pp-media">
+  <video controls muted playsinline preload="metadata" width="960" height="540" poster="../img/gesture-control/ur5e-gesture-control-demo-xamdamov-abu-bakr.jpg" aria-label="Demo: the UR5e moves to a different pose for each hand gesture">
+    <source src="../video/ur5e-gesture-control-xamdamov-abu-bakr.mp4" type="video/mp4">
+    <a href="https://github.com/Xamdamov-Abu-Bakr/ur5e-gesture-control/blob/main/assets/demo/ur5e-gesture-control-demo.mp4">Watch the demo video on GitHub</a>
+  </video>
+  <figcaption class="cap">The demo on the physical UR5e, 20 seconds, no sound. The operator&rsquo;s hand is at the right edge of the frame. <a href="https://github.com/Xamdamov-Abu-Bakr/ur5e-gesture-control/blob/main/assets/demo/ur5e-gesture-control-demo.mp4">Original file on GitHub</a></figcaption>
+</figure>
+
+<div class="wrap pp-body">
+
+  <section class="pp-sec" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <div class="content">
+      <figure class="pipeline">
+        <figcaption class="pipe-title">From a hand to a robot pose</figcaption>
+        <div class="track">
+        <svg class="rail" viewBox="0 0 1000 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path class="rail-line" d="M10 12 H990" pathLength="1"/>
+        </svg>
+        <ol class="steps n4">
+          <li data-kind="you">
+            <span class="node" aria-hidden="true"></span>
+            <p class="who"><span class="step-n">1</span> Camera</p>
+            <h4>Finds the operator.</h4>
+            <p>YuNet detects the face, locks on one person and zooms digitally to keep them framed.</p>
+          </li>
+          <li data-kind="model">
+            <span class="node" aria-hidden="true"></span>
+            <p class="who"><span class="step-n">2</span> Hand zone</p>
+            <h4>Reads the right hand.</h4>
+            <p>A zone next to the face, scaled by its size. MediaPipe gives the hand landmarks inside it.</p>
+          </li>
+          <li data-kind="gate">
+            <span class="node" aria-hidden="true"></span>
+            <p class="who"><span class="step-n">3</span> Confirmation</p>
+            <h4>Waits for a steady gesture.</h4>
+            <p>3 seconds with 85% agreement, and only if the robot reports that it is ready.</p>
+          </li>
+          <li data-kind="human">
+            <span class="node" aria-hidden="true"></span>
+            <p class="who"><span class="step-n">4</span> UR5e</p>
+            <h4>Moves, and reports back.</h4>
+            <p>A URScript command goes out. A separate read-only RTDE channel checks that the arm arrived.</p>
+          </li>
+        </ol>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="map-title">
+    <h2 id="map-title">Gestures and moves</h2>
+    <div class="content">
+      <dl class="table">
+        <div><dt>Fist</dt><dd><span>A straight-line Cartesian move (<code>movel</code>) to its taught target</span></dd></div>
+        <div><dt>1 to 5 fingers</dt><dd><span>A joint-space move (<code>movej</code>) to the pose taught for that count</span></dd></div>
+        <div><dt>Speeds</dt><dd><span>0.05 m/s for straight moves, 0.25 rad/s for joint moves</span></dd></div>
+        <div><dt>Keyboard</dt><dd><span>Keys 0 to 5 request a pose, g switches gesture control, x stops and latches it</span></dd></div>
+      </dl>
+      <p class="note">The classifier looks at which fingers are raised, not only how many. Whether the camera image is mirrored depends on the setup, so the right hand has to be checked before motion is enabled.</p>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="limits-title">
+    <h2 id="limits-title">Limits</h2>
+    <div class="content">
+      <ul class="points">
+        <li>The software interlocks are not safety-rated. The physical emergency stop stays essential.</li>
+        <li>There is no collision-free path planning. A target pose is not a safe path by itself.</li>
+        <li>Lighting, a hidden hand and a mirrored camera all affect recognition.</li>
+        <li>The hand zone in centimetres is an estimate from an assumed 16 cm face, not a calibrated measurement.</li>
+        <li>The public repository leaves out the taught poses, camera details and addresses, so it does not move a robot out of the box.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="credit-title">
+    <h2 id="credit-title">Credits and files</h2>
+    <div class="content">
+      <p>The finger-state idea comes from <a href="https://github.com/Rebots-Spain/robodk_vision">Rebots-Spain/robodk_vision</a>. My version talks to the real robot through URScript and RTDE and adds operator tracking, the hand zone and the timed confirmation.</p>
+      <p class="row-link"><a href="https://github.com/Xamdamov-Abu-Bakr/ur5e-gesture-control">Code and README on GitHub</a></p>
+      <p class="row-link"><a href="https://github.com/Xamdamov-Abu-Bakr/ur5e-gesture-control/blob/main/docs/UR5e_Gesture_Control_PUBLIC.pdf">Technical report with flowcharts (PDF)</a></p>
+    </div>
+  </section>
+
+</div>
+
+<aside class="more" aria-labelledby="more-title">
+  <div class="wrap more-in">
+    <h2 id="more-title">Other projects</h2>
+    <nav class="more-list" aria-label="Other projects">
+      <a href="../yam/"><span class="mt">I2RT YAM robot arm</span><span class="md">Lab notes from six days with a 6-axis arm: camera-guided grasps, a hand-following mode, far reach.</span></a>
+      <a href="../ur5e-planner/"><span class="mt">UR5e AI Motion Planner</span><span class="md">A sentence in plain language becomes a validated URScript program. The operator approves every move.</span></a>
+      <a href="../#projects"><span class="mt">All projects</span><span class="md">Halo, Monetra, the UR5e handover and earlier work, on the home page.</span></a>
+    </nav>
+  </div>
+</aside>
+
+<section id="contact" class="contact slim" aria-labelledby="contact-title">
+  <div class="wrap contact-in">
+    <div class="contact-head">
+      <h2 class="section-title" id="contact-title">Contact</h2>
+      <p>Tashkent, Uzbekistan</p>
+      <a class="mail" href="mailto:ab.xamdamov@gmail.com">ab.xamdamov@gmail.com</a>
+    </div>
+    <ul class="links">
+      <li><a rel="me noopener" href="https://github.com/Xamdamov-Abu-Bakr"><span class="ln">GitHub</span><span class="lh">Xamdamov-Abu-Bakr</span></a></li>
+      <li><a rel="me noopener" href="https://www.linkedin.com/in/xamdamov-abu-bakr"><span class="ln">LinkedIn</span><span class="lh">xamdamov-abu-bakr</span></a></li>
+      <li><a rel="me noopener" href="https://t.me/Xamdamov_Abu_Bakr"><span class="ln">Telegram</span><span class="lh">@Xamdamov_Abu_Bakr</span></a></li>
+      <li><a rel="me noopener" href="https://x.com/XamdamovAbuBakr"><span class="ln">X</span><span class="lh">@XamdamovAbuBakr</span></a></li>
+    </ul>
+  </div>
+  <footer class="foot wrap">
+    <p>Xamdamov Abu Bakr</p>
+    <p><a href="../">Home page</a></p>
+  </footer>
+</section>
+
+</main>
+<script src="../site.js" defer></script>
+</body>
+</html>

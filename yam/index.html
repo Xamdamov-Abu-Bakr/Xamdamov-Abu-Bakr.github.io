@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I2RT YAM robot arm: lab notes | Xamdamov Abu Bakr</title>
+<meta name="description" content="Xamdamov Abu Bakr's research on the I2RT YAM arm: camera-guided grasps up to 70.8 cm, a hand-following mode and a tower of cubes, over six lab days.">
+<link rel="canonical" href="https://xamdamov-abu-bakr.github.io/yam/">
+<meta name="author" content="Xamdamov Abu Bakr">
+<meta name="theme-color" content="#F3F4F1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Xamdamov Abu Bakr">
+<meta property="og:title" content="I2RT YAM robot arm: lab notes | Xamdamov Abu Bakr">
+<meta property="og:description" content="Xamdamov Abu Bakr's research on the I2RT YAM arm: camera-guided grasps up to 70.8 cm, a hand-following mode and a tower of cubes, over six lab days.">
+<meta property="og:url" content="https://xamdamov-abu-bakr.github.io/yam/">
+<meta property="og:image" content="https://xamdamov-abu-bakr.github.io/img/yam/og-yam-xamdamov-abu-bakr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The I2RT YAM arm stretched across a table, holding a blue cube">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@XamdamovAbuBakr">
+<meta name="twitter:title" content="I2RT YAM robot arm: lab notes | Xamdamov Abu Bakr">
+<meta name="twitter:description" content="Xamdamov Abu Bakr's research on the I2RT YAM arm: camera-guided grasps up to 70.8 cm, a hand-following mode and a tower of cubes, over six lab days.">
+<meta name="twitter:image" content="https://xamdamov-abu-bakr.github.io/img/yam/og-yam-xamdamov-abu-bakr.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/source-serif-4-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://xamdamov-abu-bakr.github.io/yam/",
+      "url": "https://xamdamov-abu-bakr.github.io/yam/",
+      "name": "I2RT YAM robot arm: lab notes | Xamdamov Abu Bakr",
+      "description": "Xamdamov Abu Bakr's research on the I2RT YAM arm: camera-guided grasps up to 70.8 cm, a hand-following mode and a tower of cubes, over six lab days.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "about": {
+        "@id": "https://xamdamov-abu-bakr.github.io/yam/#project"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://xamdamov-abu-bakr.github.io/img/yam/yam-far-grasp-71cm-step-by-step-xamdamov-abu-bakr.jpg"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Xamdamov Abu Bakr",
+            "item": "https://xamdamov-abu-bakr.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Projects",
+            "item": "https://xamdamov-abu-bakr.github.io/#projects"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "I2RT YAM robot arm",
+            "item": "https://xamdamov-abu-bakr.github.io/yam/"
+          }
+        ]
+      },
+      "dateModified": "2026-12-16"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://xamdamov-abu-bakr.github.io/yam/#project",
+      "name": "I2RT YAM robot arm research",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "dateCreated": "2026-12-05",
+      "description": "Research on the I2RT YAM 6-axis robot arm: CAN bus bring-up on Ubuntu, camera calibration, camera-guided grasps and a hand-following mode.",
+      "keywords": "I2RT YAM, robot arm, SocketCAN, camera calibration, grasping, Xamdamov Abu Bakr"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://xamdamov-abu-bakr.github.io/img/yam/yam-far-grasp-71cm-step-by-step-xamdamov-abu-bakr.jpg",
+      "contentUrl": "https://xamdamov-abu-bakr.github.io/img/yam/yam-far-grasp-71cm-step-by-step-xamdamov-abu-bakr.jpg",
+      "caption": "The I2RT YAM arm picks up a cube 70.8 cm away and places it 3 mm from the target",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "copyrightNotice": "Xamdamov Abu Bakr",
+      "creditText": "Xamdamov Abu Bakr",
+      "dateCreated": "2026-12-14"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <a class="bar-name" href="../">Xamdamov Abu Bakr</a>
+    <nav aria-label="Site">
+      <a href="../#projects">Projects</a>
+      <a href="../#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+
+<header class="wrap pp-head">
+  <p class="crumb"><a href="../#projects">All projects</a></p>
+  <div class="pp-intro">
+    <p class="kicker"><span class="status" data-s="dev">Research, in progress</span><span>Lab days since <time datetime="2026-12-05">5 December 2026</time></span></p>
+    <h1 class="pp-title">I2RT YAM robot arm</h1>
+    <p class="pp-lede">I am researching a 6-axis I2RT YAM arm on my own: bringing it up on Ubuntu, teaching it to find and pick up cubes with a camera, and measuring every result. From the same work I am preparing lessons about the arm for older students.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>Arm</dt><dd>I2RT YAM, six joints and a gripper, driven over CAN bus</dd></div>
+    <div><dt>Software</dt><dd>Ubuntu, SocketCAN, a USB-CAN adapter, the I2RT SDK, Viser, PD control</dd></div>
+    <div><dt>Vision</dt><dd>A camera over the table, calibrated from table points to robot coordinates</dd></div>
+    <div><dt>Best run</dt><dd>11 far grasps out of 11 on day 6, placed 0.6 to 7.0 mm from the target</dd></div>
+  </dl>
+</header>
+
+<figure class="wrap pp-media">
+  <picture>
+        <source type="image/webp" srcset="../img/yam/yam-far-grasp-71cm-step-by-step-xamdamov-abu-bakr.webp">
+        <img src="../img/yam/yam-far-grasp-71cm-step-by-step-xamdamov-abu-bakr.jpg" width="1920" height="500" fetchpriority="high" decoding="async" alt="Six frames of the I2RT YAM arm: it reaches out, approaches a blue cube in a straight line, picks it up 71 cm away, carries it, sets it down and ends 3 mm from the target">
+      </picture>
+  <figcaption class="cap">Day 5, 14 December 2026. The farthest cube, 70.8 cm from the robot, picked up on the first try and set down 3 mm from the target.</figcaption>
+</figure>
+
+<div class="wrap pp-body">
+
+  <section class="pp-sec" aria-labelledby="days-title">
+    <h2 id="days-title">Six lab days</h2>
+    <div class="content">
+      <p>Every number below comes from my engineering log for that day. Where a goal was missed, the log says so, and so does this page.</p>
+      <dl class="table">
+        <div><dt><time datetime="2026-12-05">5 December</time></dt><dd><strong>Bring-up, motion tests, camera</strong><span>The arm places a cube in the centre to about 2 mm, in a cycle of about 30 s. A correction step from the encoders cut the mean joint error from 1.55&deg; to 0.29&deg;. Camera calibration on 9 points: RMS 0.94 mm.</span></dd></div>
+        <div><dt><time datetime="2026-12-07">7 December</time></dt><dd><strong>A cube at any angle</strong><span>19 grasps out of 19, with the cube turned from &minus;45&deg; to +38&deg;. By the encoders every placement was within 2.2 mm. The camera counted only 4 of 10 inside 5 mm, because the camera itself was off by about 6.5 mm.</span></dd></div>
+        <div><dt><time datetime="2026-12-09">9 December</time></dt><dd><strong>A tower of three cubes</strong><span>3 towers out of 3, three levels and 19 cm high, and nothing fell. The goal was 5 out of 5; I ran out of time before reaching it.</span></dd></div>
+        <div><dt><time datetime="2026-12-11">11 December</time></dt><dd><strong>Mirror mode: the arm follows a hand</strong><span>Led by the operator&rsquo;s hand, the arm picked up a 7 cm cube, carried it 25 cm and set it down. 10 runs without an emergency stop. Phone video over a cable gave a steady 30 frames per second.</span></dd></div>
+        <div><dt><time datetime="2026-12-14">14 December</time></dt><dd><strong>Far grasp</strong><span>6 out of 6 on the first try. The farthest cube was 70.8 cm away, where the working zone used to end at 38 cm. The wrist tilts 60&deg; for the long reach. I found dry friction in the joints and rewrote the control around it.</span></dd></div>
+        <div><dt><time datetime="2026-12-15">15 December</time></dt><dd><strong>Fast calibration, accurate far grasp</strong><span>Calibration on 8 of 8 points, RMS 2.1 mm, now in under 5 minutes. Far grasp 11 out of 11, with an error of 0.6 to 7.0 mm. The stretched arm sags by about 32 mm per metre of reach beyond 30 cm; the control now corrects for it.</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="pics-title">
+    <h2 id="pics-title">From the lab</h2>
+    <div class="content gallery">
+      <figure class="wide">
+        <picture>
+        <source type="image/webp" srcset="../img/yam/yam-grasp-map-six-cubes-xamdamov-abu-bakr.webp">
+        <img src="../img/yam/yam-grasp-map-six-cubes-xamdamov-abu-bakr.jpg" width="1118" height="806" loading="lazy" decoding="async" alt="Top-view map of six cubes around the robot base at 36 to 71 cm, all picked on the first try, with the old and the new working zone">
+      </picture>
+        <figcaption class="cap">Day 5: where the six cubes stood and how far each was from the base. All six were picked on the first try.</figcaption>
+      </figure>
+      <figure>
+        <picture>
+        <source type="image/webp" srcset="../img/yam/yam-mirror-mode-hand-tracking-xamdamov-abu-bakr.webp">
+        <img src="../img/yam/yam-mirror-mode-hand-tracking-xamdamov-abu-bakr.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Camera view in mirror mode: an open right hand with tracked landmarks, the label FOLLOW gripper open and the robot target in metres">
+      </picture>
+        <figcaption class="cap">Day 4, mirror mode. An open palm leads the arm, and the overlay prints the robot target in metres. Face pixelated.</figcaption>
+      </figure>
+      <figure>
+        <picture>
+        <source type="image/webp" srcset="../img/yam/yam-rotated-cube-grasp-xamdamov-abu-bakr.webp">
+        <img src="../img/yam/yam-rotated-cube-grasp-xamdamov-abu-bakr.jpg" width="1280" height="710" loading="lazy" decoding="async" alt="Four frames: a cube turned by 19 degrees, the arm coming in diagonally, the wrist turned outward, and the cube picked up">
+      </picture>
+        <figcaption class="cap">A cube turned by 19&deg;. The arm comes in diagonally and turns the wrist outward.</figcaption>
+      </figure>
+      <figure class="wide">
+        <picture>
+        <source type="image/webp" srcset="../img/yam/yam-60-degree-tilt-grasp-xamdamov-abu-bakr.webp">
+        <img src="../img/yam/yam-60-degree-tilt-grasp-xamdamov-abu-bakr.jpg" width="1280" height="250" loading="lazy" decoding="async" alt="Two frames: a grasp straight down from above, and a grasp with a 60 degree tilt and the arm extended">
+      </picture>
+        <figcaption class="cap">Straight down reaches about 50 cm. Tilted 60 to 70Tilting the wrist 60&deg; with the arm stretched reaches about 75 cm.deg; with the arm stretched, it reaches about 75 cm.</figcaption>
+      </figure>
+      <figure class="wide">
+        <picture>
+        <source type="image/webp" srcset="../img/yam/yam-camera-zone-37-to-54cm-xamdamov-abu-bakr.webp">
+        <img src="../img/yam/yam-camera-zone-37-to-54cm-xamdamov-abu-bakr.jpg" width="1280" height="285" loading="lazy" decoding="async" alt="Two camera views of the table: before, the camera sees cubes up to 37 cm away; after moving it, up to 54 cm">
+      </picture>
+        <figcaption class="cap">Moving the camera widened the area it can see on the table from 37 cm to 54 cm.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="can-title">
+    <h2 id="can-title">What the arm does now</h2>
+    <div class="content">
+      <ul class="points">
+        <li><strong>Accurate joint moves.</strong> A correction after each move removes the shortfall that friction and weight cause.</li>
+        <li><strong>Sees the cube.</strong> The camera finds it, and the calibration turns pixels into table coordinates.</li>
+        <li><strong>Grasps at any angle.</strong> A second grasp with a turn of the wrist straightens the cube in the fingers.</li>
+        <li><strong>Builds a tower</strong> of several cubes from a tracker of the scene.</li>
+        <li><strong>Follows a hand.</strong> The palm leads, a fist grasps, a left fist sends the arm home.</li>
+        <li><strong>Reaches far,</strong> with a tilted wrist and smooth control that allows for friction and sag.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="open-title">
+    <h2 id="open-title">Still open</h2>
+    <div class="content">
+      <ul class="points">
+        <li>The camera reads a cube&rsquo;s rotation with an error of up to 23&deg;. That causes most of the placement error left.</li>
+        <li>On the real arm only 60% speed is tested so far. Next is 0.8, then full speed.</li>
+        <li>The earlier tasks, the centre placement and the tower, still run on the old control and need moving to the new one.</li>
+        <li>The tower goal of 5 out of 5 is not closed yet. The code for it is ready.</li>
+        <li>Not tested yet: the fast calibration after moving the camera, grasps beyond 71 cm, and a retry after a miss.</li>
+      </ul>
+      <p class="note">Next comes the work for the lessons: a simple student interface for the arm, then tasks such as a pyramid, tic-tac-toe, sorting by colour and a &ldquo;build it like me&rdquo; mode.</p>
+    </div>
+  </section>
+
+</div>
+
+<aside class="more" aria-labelledby="more-title">
+  <div class="wrap more-in">
+    <h2 id="more-title">Other projects</h2>
+    <nav class="more-list" aria-label="Other projects">
+      <a href="../ur5e-planner/"><span class="mt">UR5e AI Motion Planner</span><span class="md">A sentence in plain language becomes a validated URScript program. The operator approves every move.</span></a>
+      <a href="../gesture-control/"><span class="mt">UR5e gesture control</span><span class="md">A fist or one to five fingers sends a UR5e to a taught pose, after a 3-second hold. With the demo video.</span></a>
+      <a href="../#projects"><span class="mt">All projects</span><span class="md">Halo, Monetra, the UR5e handover and earlier work, on the home page.</span></a>
+    </nav>
+  </div>
+</aside>
+
+<section id="contact" class="contact slim" aria-labelledby="contact-title">
+  <div class="wrap contact-in">
+    <div class="contact-head">
+      <h2 class="section-title" id="contact-title">Contact</h2>
+      <p>Tashkent, Uzbekistan</p>
+      <a class="mail" href="mailto:ab.xamdamov@gmail.com">ab.xamdamov@gmail.com</a>
+    </div>
+    <ul class="links">
+      <li><a rel="me noopener" href="https://github.com/Xamdamov-Abu-Bakr"><span class="ln">GitHub</span><span class="lh">Xamdamov-Abu-Bakr</span></a></li>
+      <li><a rel="me noopener" href="https://www.linkedin.com/in/xamdamov-abu-bakr"><span class="ln">LinkedIn</span><span class="lh">xamdamov-abu-bakr</span></a></li>
+      <li><a rel="me noopener" href="https://t.me/Xamdamov_Abu_Bakr"><span class="ln">Telegram</span><span class="lh">@Xamdamov_Abu_Bakr</span></a></li>
+      <li><a rel="me noopener" href="https://x.com/XamdamovAbuBakr"><span class="ln">X</span><span class="lh">@XamdamovAbuBakr</span></a></li>
+    </ul>
+  </div>
+  <footer class="foot wrap">
+    <p>Xamdamov Abu Bakr</p>
+    <p><a href="../">Home page</a></p>
+  </footer>
+</section>
+
+</main>
+<script src="../site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UR5e AI Motion Planner | Xamdamov Abu Bakr</title>
+<meta name="description" content="Xamdamov Abu Bakr's UR5e AI Motion Planner: a local model plans a task in plain language, code checks every line, and an operator approves before the arm moves.">
+<link rel="canonical" href="https://xamdamov-abu-bakr.github.io/ur5e-planner/">
+<meta name="author" content="Xamdamov Abu Bakr">
+<meta name="theme-color" content="#F3F4F1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Xamdamov Abu Bakr">
+<meta property="og:title" content="UR5e AI Motion Planner | Xamdamov Abu Bakr">
+<meta property="og:description" content="Xamdamov Abu Bakr's UR5e AI Motion Planner: a local model plans a task in plain language, code checks every line, and an operator approves before the arm moves.">
+<meta property="og:url" content="https://xamdamov-abu-bakr.github.io/ur5e-planner/">
+<meta property="og:image" content="https://xamdamov-abu-bakr.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Xamdamov Abu Bakr by a lake with hills behind him">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@XamdamovAbuBakr">
+<meta name="twitter:title" content="UR5e AI Motion Planner | Xamdamov Abu Bakr">
+<meta name="twitter:description" content="Xamdamov Abu Bakr's UR5e AI Motion Planner: a local model plans a task in plain language, code checks every line, and an operator approves before the arm moves.">
+<meta name="twitter:image" content="https://xamdamov-abu-bakr.github.io/og-image.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/source-serif-4-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://xamdamov-abu-bakr.github.io/ur5e-planner/",
+      "url": "https://xamdamov-abu-bakr.github.io/ur5e-planner/",
+      "name": "UR5e AI Motion Planner | Xamdamov Abu Bakr",
+      "description": "Xamdamov Abu Bakr's UR5e AI Motion Planner: a local model plans a task in plain language, code checks every line, and an operator approves before the arm moves.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "about": {
+        "@id": "https://xamdamov-abu-bakr.github.io/ur5e-planner/#project"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Xamdamov Abu Bakr",
+            "item": "https://xamdamov-abu-bakr.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Projects",
+            "item": "https://xamdamov-abu-bakr.github.io/#projects"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "UR5e AI Motion Planner",
+            "item": "https://xamdamov-abu-bakr.github.io/ur5e-planner/"
+          }
+        ]
+      },
+      "dateModified": "2026-12-16"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://xamdamov-abu-bakr.github.io/ur5e-planner/#project",
+      "name": "UR5e AI Motion Planner",
+      "codeRepository": "https://github.com/Xamdamov-Abu-Bakr/ur5e-ai-agent",
+      "programmingLanguage": "Python",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://xamdamov-abu-bakr.github.io/#person",
+        "name": "Xamdamov Abu Bakr",
+        "url": "https://xamdamov-abu-bakr.github.io/"
+      },
+      "version": "3.0",
+      "dateModified": "2026-12-06",
+      "description": "Local-first AI planning for a Universal Robots UR5e: plain-language tasks become URScript, checked by a deterministic validator and approved by an operator before execution."
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <a class="bar-name" href="../">Xamdamov Abu Bakr</a>
+    <nav aria-label="Site">
+      <a href="../#projects">Projects</a>
+      <a href="../#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+
+<header class="wrap pp-head">
+  <p class="crumb"><a href="../#projects">All projects</a></p>
+  <div class="pp-intro">
+    <p class="kicker"><span class="status" data-s="ok">Tested on a physical UR5e</span><span>Version 3.0, <time datetime="2026-12-06">6 December 2026</time></span><span>Experimental</span></p>
+    <h1 class="pp-title">UR5e AI Motion Planner</h1>
+    <p class="pp-lede">You type a task in plain language. A model running on the same computer plans it, ordinary code writes and checks the robot program, and the arm moves only after an operator approves it.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>Robot</dt><dd>Universal Robots UR5e with an OnRobot RG2 or RG6 gripper</dd></div>
+    <div><dt>Model</dt><dd>gpt-oss:20b through Ollama, on the local machine. No cloud, no silent fallback.</dd></div>
+    <div><dt>Language</dt><dd>Python 3.13 or newer, standard library only</dd></div>
+    <div><dt>Report</dt><dd>A 29-page engineering report, version 2.2</dd></div>
+  </dl>
+</header>
+
+<div class="wrap pp-body">
+
+  <section class="pp-sec" aria-labelledby="ex-title">
+    <h2 id="ex-title">What you type</h2>
+    <div class="content">
+      <div class="example">
+        <p class="example-label">A task</p>
+        <p class="example-code"><code>/ai move 20 mm up, then return to the exact starting position and hold</code></p>
+      </div>
+      <p>Plain text without <code>/ai</code> works too. Questions such as &ldquo;how far can you go left?&rdquo; get an answer from the live robot state, with no motion at all.</p>
+      <dl class="cmds">
+        <div><dt><code>/robot</code></dt><dd>Visits the corners of the workspace and returns. Built by code, no AI, same checks and approval.</dd></div>
+        <div><dt><code>/self</code></dt><dd>Abilities, position, room in each direction, reach, limits and the last task.</dd></div>
+        <div><dt><code>/pose save NAME</code></dt><dd>Saves a pose that a later task can name.</dd></div>
+        <div><dt><code>s</code></dt><dd>Software stop, handled outside the AI, during planning and during motion.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="flow-title">
+    <h2 id="flow-title">From a sentence to a moving arm</h2>
+    <div class="content">
+      <ol class="plain-steps">
+        <li><b>The local model plans the task in named steps.</b><span>It proposes moves and parameters. It does no arithmetic.</span></li>
+        <li><b>Code works out every number.</b><span>Poses, offsets, arcs and polygon corners are calculated in software.</span></li>
+        <li><b>Code writes URScript for each step, then the whole program.</b><span>Free URScript from the model is not accepted.</span></li>
+        <li><b>The validator checks it.</b><span>Workspace, speed, acceleration, joint and gripper limits, and the arm&rsquo;s own reach along the whole path. A failing step is repaired on its own, up to three times, then everything is checked again.</span></li>
+        <li><b>A second model call reviews it.</b><span>Advisory only. The validator and the operator decide.</span></li>
+        <li><b>The operator sees the plan and the code.</b><span>Cancel is the default button, so approving takes a deliberate key press.</span></li>
+        <li><b>A fresh check, then the arm moves.</b><span>The robot state is read again and the program is validated again before it is sent. RTDE reports the result.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="reach-title">
+    <h2 id="reach-title">Reach and self-collision</h2>
+    <div class="content">
+      <p>Before a move is accepted, the validator solves the arm&rsquo;s inverse kinematics from the live joints and the live tool offset, along the whole path. A joint solution has to exist, the elbow and the wrist stay away from singular poses, the arm never stretches past 90% of its reach, and a capsule model of the links, the tool, the base and the table must show no contact.</p>
+      <p>If a target is out of comfortable reach, the planner can adjust it: it keeps X and Y and changes the height first, and it always stops 2 cm short of the edge. The plan then shows an <code>ADJUSTED</code> note for the operator.</p>
+      <p class="note">This is not certified collision checking. It does not know about obstacles, cables or a workpiece.</p>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="v3-title">
+    <h2 id="v3-title">What version 3.0 added</h2>
+    <div class="content">
+      <ul class="points">
+        <li><strong>Touch.</strong> A probing move with the UR5e force sensor: it stops on contact, then returns or backs off.</li>
+        <li><strong>If and else.</strong> Branches decided on the controller at run time, for example &ldquo;is an object in the fingers?&rdquo;. The validator walks every branch.</li>
+        <li><strong>Shapes.</strong> Rectangles, ellipses, stars, spirals, a 3D helix, zigzag scans and custom outlines, with every point computed in code.</li>
+        <li><strong>Named poses and session memory,</strong> so &ldquo;again&rdquo; and &ldquo;undo&rdquo; work.</li>
+        <li><strong>Reconnecting RTDE.</strong> A lost data stream used to leave the program blind until a restart. While the stream is down, motion is still refused.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pp-sec" aria-labelledby="lim-title">
+    <h2 id="lim-title">Limits</h2>
+    <div class="content">
+      <ul class="points">
+        <li>Only gpt-oss:20b was tested. Other Ollama models can be set, but they are untested.</li>
+        <li>The home pose, workspace and speed limits belong to the original robot cell and are not safe for another one as they are.</li>
+        <li>The software does not replace the robot&rsquo;s certified safety functions or the physical emergency stop.</li>
+      </ul>
+      <p class="row-link"><a href="https://github.com/Xamdamov-Abu-Bakr/ur5e-ai-agent">Code and README on GitHub</a></p>
+      <p class="row-link"><a href="https://github.com/Xamdamov-Abu-Bakr/ur5e-ai-agent/blob/main/docs/UR5e_AI_Motion_Planner_Technical_Documentation_v2.2.pdf">The 29-page engineering report (PDF)</a></p>
+    </div>
+  </section>
+
+</div>
+
+<aside class="more" aria-labelledby="more-title">
+  <div class="wrap more-in">
+    <h2 id="more-title">Other projects</h2>
+    <nav class="more-list" aria-label="Other projects">
+      <a href="../yam/"><span class="mt">I2RT YAM robot arm</span><span class="md">Lab notes from six days with a 6-axis arm: camera-guided grasps, a hand-following mode, far reach.</span></a>
+      <a href="../gesture-control/"><span class="mt">UR5e gesture control</span><span class="md">A fist or one to five fingers sends a UR5e to a taught pose, after a 3-second hold. With the demo video.</span></a>
+      <a href="../#projects"><span class="mt">All projects</span><span class="md">Halo, Monetra, the UR5e handover and earlier work, on the home page.</span></a>
+    </nav>
+  </div>
+</aside>
+
+<section id="contact" class="contact slim" aria-labelledby="contact-title">
+  <div class="wrap contact-in">
+    <div class="contact-head">
+      <h2 class="section-title" id="contact-title">Contact</h2>
+      <p>Tashkent, Uzbekistan</p>
+      <a class="mail" href="mailto:ab.xamdamov@gmail.com">ab.xamdamov@gmail.com</a>
+    </div>
+    <ul class="links">
+      <li><a rel="me noopener" href="https://github.com/Xamdamov-Abu-Bakr"><span class="ln">GitHub</span><span class="lh">Xamdamov-Abu-Bakr</span></a></li>
+      <li><a rel="me noopener" href="https://www.linkedin.com/in/xamdamov-abu-bakr"><span class="ln">LinkedIn</span><span class="lh">xamdamov-abu-bakr</span></a></li>
+      <li><a rel="me noopener" href="https://t.me/Xamdamov_Abu_Bakr"><span class="ln">Telegram</span><span class="lh">@Xamdamov_Abu_Bakr</span></a></li>
+      <li><a rel="me noopener" href="https://x.com/XamdamovAbuBakr"><span class="ln">X</span><span class="lh">@XamdamovAbuBakr</span></a></li>
+    </ul>
+  </div>
+  <footer class="foot wrap">
+    <p>Xamdamov Abu Bakr</p>
+    <p><a href="../">Home page</a></p>
+  </footer>
+</section>
+
+</main>
+<script src="../site.js" defer></script>
+</body>
+</html>

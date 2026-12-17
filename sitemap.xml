@@ -1,7 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://xamdamov-abu-bakr.github.io/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/portrait-752.jpg</image:loc></image:image>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/yam/yam-far-grasp-71cm-xamdamov-abu-bakr.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://xamdamov-abu-bakr.github.io/yam/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/yam/yam-far-grasp-71cm-step-by-step-xamdamov-abu-bakr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/yam/yam-grasp-map-six-cubes-xamdamov-abu-bakr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/yam/yam-mirror-mode-hand-tracking-xamdamov-abu-bakr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/yam/yam-rotated-cube-grasp-xamdamov-abu-bakr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/yam/yam-60-degree-tilt-grasp-xamdamov-abu-bakr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/yam/yam-camera-zone-37-to-54cm-xamdamov-abu-bakr.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://xamdamov-abu-bakr.github.io/ur5e-planner/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://xamdamov-abu-bakr.github.io/gesture-control/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://xamdamov-abu-bakr.github.io/img/gesture-control/ur5e-gesture-control-demo-xamdamov-abu-bakr.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://xamdamov-abu-bakr.github.io/img/gesture-control/ur5e-gesture-control-demo-xamdamov-abu-bakr.jpg</video:thumbnail_loc>
+      <video:title>UR5e gesture control demo by Xamdamov Abu Bakr</video:title>
+      <video:description>A physical UR5e moves to taught poses chosen by hand gestures in front of a network camera.</video:description>
+      <video:content_loc>https://xamdamov-abu-bakr.github.io/video/ur5e-gesture-control-xamdamov-abu-bakr.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-11-03T12:56:53+05:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
