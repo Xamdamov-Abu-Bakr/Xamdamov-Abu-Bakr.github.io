@@ -4,13 +4,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://xamdamov.cv/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://xamdamov.cv/img/portrait-752.jpg</image:loc></image:image>
     <image:image><image:loc>https://xamdamov.cv/img/yam/yam-far-grasp-71cm-xamdamov-abu-bakr.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://xamdamov.cv/yam/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://xamdamov.cv/img/yam/yam-far-grasp-71cm-step-by-step-xamdamov-abu-bakr.jpg</image:loc></image:image>
     <image:image><image:loc>https://xamdamov.cv/img/yam/yam-grasp-map-six-cubes-xamdamov-abu-bakr.jpg</image:loc></image:image>
     <image:image><image:loc>https://xamdamov.cv/img/yam/yam-mirror-mode-hand-tracking-xamdamov-abu-bakr.jpg</image:loc></image:image>
