@@ -4,9 +4,14 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://xamdamov.cv/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://xamdamov.cv/img/portrait-752.jpg</image:loc></image:image>
     <image:image><image:loc>https://xamdamov.cv/img/yam/yam-far-grasp-71cm-xamdamov-abu-bakr.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://xamdamov.cv/ru/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://xamdamov.cv/img/portrait-752.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://xamdamov.cv/yam/</loc>
